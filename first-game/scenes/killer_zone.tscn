@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://dm4x8kub60ns"]
+
+[ext_resource type="Script" uid="uid://lbhw5f3aylmy" path="res://scripts/killer zone.gd" id="1_1ngcp"]
+
+[node name="Killer zone" type="Area2D" unique_id=1263231561]
+position = Vector2(4608, 11008)
+collision_mask = 3
+script = ExtResource("1_1ngcp")
+
+[node name="Timer" type="Timer" parent="." unique_id=1720701011]
+wait_time = 0.418
+one_shot = true
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]
+[connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]
